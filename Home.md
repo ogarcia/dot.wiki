@@ -32,3 +32,20 @@ curl -Ls http://bit.ly/1zK4ZDi -o ~/.dot/.git/hooks/post-commit && \
 chmod +x ~/.dot/.git/hooks/post-commit && \
 cd ~/.dot && .git/hooks/post-commit && cd && source .bashrc
 ```
+
+## Configuring local_auto.d
+
+You can configure a local_auto.d directory for local machine config (that not be controlled by git). Simply make the following directories and put your scripts inside.
+
+```bash
+mkdir -p ~/.dot/bash/local_auto.d
+mkdir -p ~/.dot/zsh/local_auto.d
+```
+
+## Set locales
+
+If you wish you can set a locale configuration in _local_auto.d_ for your user.
+
+```bash
+echo 'export LANG="es_ES.UTF-8"' | tee ~/.dot/bash/local_auto.d/locale.bash ~/.dot/zsh/local_auto.d/locale.zsh
+```
