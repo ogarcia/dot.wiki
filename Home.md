@@ -60,5 +60,5 @@ echo '
 let g:user    = "Billy Bookcase"
 let g:email   = "billy@mandy.email"
 let g:license = "WTFPL"
-' > ~/.vimrc.local
+' >> ~/.vimrc.local
 ```
