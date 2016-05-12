@@ -33,13 +33,13 @@ chmod +x ~/.dot/.git/hooks/post-commit && \
 cd ~/.dot && .git/hooks/post-commit && cd && source .bashrc
 ```
 
-## Set locales
+## Configuring private_auto.d
 
-If you wish you can set a locale configuration in _local_auto.d_ for your user.
+You can configure a _private_auto.d_ directory for your private config and track it in your private git repo. Simply make the following directories and put your scripts inside.
 
 ```bash
-echo 'export LANG="es_ES.UTF-8"' | \
-tee ~/.dot/bash/local_auto.d/locale.bash ~/.dot/zsh/local_auto.d/locale.zsh
+mkdir -p ~/.dot/bash/private_auto.d
+mkdir -p ~/.dot/zsh/private_auto.d
 ```
 
 ## Configuring local_auto.d
@@ -49,6 +49,15 @@ You can configure a _local_auto.d_ directory for local machine config (that not 
 ```bash
 mkdir -p ~/.dot/bash/local_auto.d
 mkdir -p ~/.dot/zsh/local_auto.d
+```
+
+## Set locales
+
+If you wish you can set a locale configuration in _local_auto.d_ for your user.
+
+```bash
+echo 'export LANG="es_ES.UTF-8"' | \
+tee ~/.dot/bash/local_auto.d/locale.bash ~/.dot/zsh/local_auto.d/locale.zsh
 ```
 
 ## Configuring local vimrc
