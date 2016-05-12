@@ -35,7 +35,7 @@ cd ~/.dot && .git/hooks/post-commit && cd && source .bashrc
 
 ## Configuring private_auto.d
 
-You can configure a _private_auto.d_ directory for your private config and track it in your private git repo. Simply make the following directories and put your scripts inside.
+You can configure a _private_auto.d_ directory for your private config and, if you wish, track it in your own git repo. Simply make the following directories and put your scripts inside.
 
 ```bash
 mkdir -p ~/.dot/bash/private_auto.d
